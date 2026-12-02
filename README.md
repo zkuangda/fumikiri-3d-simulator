@@ -3,7 +3,8 @@
 一款专为喜欢“踏切合集”的小朋友与铁路迷打造的 **3D 日本铁路平交道口（踏切 / Fumikiri）互动模拟器**。  
 基于 **Three.js** 程序化 3D 建模与 **Web Audio API** 实时音频合成，**零外部图片/模型/音频素材依赖**，同时提供 **双击即玩的单文件网页版** 与 **100% 纯离线安卓平板 APK**！
 
-> 📦 **立即下载体验**：前往 [**Releases 页面**](https://github.com/zkuangda/fumikiri-3d-simulator/releases/latest) 直接下载 `Fumikiri3D-Tablet.apk`（安卓平板纯离线安装）或 `fumikiri-3d.html`（电脑/iPad 浏览器打开即玩）。
+> 🌐 **在线直接玩（无需下载）**：[**点击进入 3D 踏切乐园（GitHub Pages）**](https://zkuangda.github.io/fumikiri-3d-simulator/)  
+> 📦 **离线下载安装包**：前往 [**Releases 页面**](https://github.com/zkuangda/fumikiri-3d-simulator/releases/latest) 下载 `Fumikiri3D-Tablet.apk`（安卓平板纯离线安装）或 `fumikiri-3d.html`（电脑/iPad 本地单文件）。
 
 ---
 
