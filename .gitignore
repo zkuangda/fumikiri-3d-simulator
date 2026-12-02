@@ -1,0 +1,15 @@
+# Release signing keys (never commit private keys)
+*.jks
+*.keystore
+
+# Build outputs & release binaries (distributed via GitHub Releases)
+Fumikiri3D-Tablet.apk
+android-app/build/
+android-app/assets/www/index.html
+android-app/assets/www/lib/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
